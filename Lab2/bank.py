@@ -1,14 +1,20 @@
 class BankAccount:
-    def __init__(self, initial_balance=0):
-        self.balance = initial_balance
+    def __init__(self, balance=0):
+        self.balance = balance
 
     def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("Invalid deposit amount")
+
         self.balance += amount
         return self.balance
 
-
     def withdraw(self, amount):
+        if amount <= 0:
+            raise ValueError("Invalid withdrawal amount")
+
         if amount > self.balance:
-            raise ValueError("Insufficient function")
-        self.balance = amount 
+            raise ValueError("Insufficient balance")
+
+        self.balance -= amount
         return self.balance
