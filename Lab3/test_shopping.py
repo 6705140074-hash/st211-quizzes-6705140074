@@ -18,3 +18,4 @@ class TestShoppingCart:
         cart = ShoppingCart()
         cart.add("Book", 20)
         cart.add("Pen", 5)
+        assert cart.total() == 25
