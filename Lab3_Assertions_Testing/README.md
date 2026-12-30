@@ -1,4 +1,4 @@
-# Lab 3 - Pytest Features
+# Lab 3 - Assertions and Pytest Features
 
 Practice with collections, floating-point numbers,
 shopping cart tests, markers, skips and expected failures.
