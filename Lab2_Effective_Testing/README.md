@@ -1,4 +1,4 @@
-# Lab 2 - Writing Test Cases
+# Lab 2 - Effective Test Cases
 
 This lab covers bank account testing, grade boundaries,
 email and age validation, and positive and negative tests.
